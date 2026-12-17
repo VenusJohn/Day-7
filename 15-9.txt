@@ -1,0 +1,57 @@
+
+import java.util.Scanner;
+
+class Emp {
+    int eno, sal;
+    String name;
+
+    void input(int n, int s, String na) {
+        eno = n;
+        sal = s;
+        name = na;
+    }
+
+    void display() {
+        System.out.println("Emp no: " + eno);
+        System.out.println("Emp sal: " + sal);
+        System.out.println("Emp name: " + name);
+    }
+}
+
+class Main {
+    public static void main(String args[]) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter no:");
+        int no = sc.nextInt();
+
+        Emp e[] = new Emp[no];
+
+        for (int i = 0; i < no; i++) {
+
+            e[i] = new Emp();
+
+            System.out.println("Enter Emp no:");
+            int n = sc.nextInt();
+
+            System.out.println("Enter Emp sal:");
+            int s = sc.nextInt();
+
+            sc.nextLine(); // Clear newline
+
+            System.out.println("Enter Emp name:");
+            String na = sc.nextLine();
+
+            e[i].input(n, s, na);
+        }
+
+        System.out.println("\nEmployee Details:");
+
+        for (int i = 0; i < no; i++) {
+            e[i].display();
+        }
+
+        sc.close();
+    }
+}

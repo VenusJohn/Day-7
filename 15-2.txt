@@ -1,0 +1,10 @@
+import java.util.Arrays;
+import java.util.stream.IntStream; // java, util, stream - paclages, IntStream
+class Main
+{
+public static void main(String args[])
+{
+int arr[]=IntStream.range(1,70).toArray();
+System.out.println(Arrays.toString(arr));
+}
+}

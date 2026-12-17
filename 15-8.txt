@@ -1,0 +1,26 @@
+class Emp
+{
+   int eno,sal;
+   String name;
+   void input(int n,int s,String na){
+      eno=n;
+      sal=s;
+      name=na;
+   }
+   void display()
+       {
+       System.out.println("Emp no:" +eno);
+       System.out.println("Emp sal:" +sal);
+       System.out.println("Emp name:" +name);
+    }
+}
+class Main
+{
+   public static void main(String args[])
+{
+Emp e =new Emp(); 
+e.input(58,100000,"VENUS");
+e.display();
+
+}
+}

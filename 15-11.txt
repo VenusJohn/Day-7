@@ -1,0 +1,12 @@
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+    String s="NGP";
+    System.out.println(s);
+    s.concat("Coimbatore");
+    System.out.println(s);
+}
+}
+
